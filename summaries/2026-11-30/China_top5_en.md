@@ -16,6 +16,11 @@ Source/Fuente: RSS + Web extraction
 Nio has completed its charging infrastructure along the Yunnan Tea Horse Ancient Road, marking a significant milestone. The electric vehicle maker aims to install 100 charging lines across scenic routes by the end of this year, enhancing accessibility for EV drivers.
 
 4. **Lenovo Legion gaming desktop appears, equipped with Z990 "Nova Lake" motherboard**
-Source/Fuente: RSS + Web extraction
+Source/Fuente: https://www.ithome.com/1/034/731.htm
 
 Lenovo recently unveiled its new gaming desktop at a product launch event, highlighting the Z990 Nova Lake motherboard as a key feature.
+
+5. **Embodied intelligence resembles 2000 portal era internet, says LimX Dynamics founder**
+Source/Fuente: https://www.ithome.com/1/034/730.htm
+
+LimX Dynamics founder Zhang Wei stated at LIMX DAY 2026 that embodied intelligence today resembles the internet industry during the 2000 portal era. He believes robots cannot be simply compared to smart cars, as they face a more complex physical world and must serve diverse industries across varied scenarios. The sector currently has bubbles and overheating similar to the early internet, but will mature as technology solves operation generalization challenges. When robots can stably complete tasks across different scenarios, the industry will enter a new development phase. Zhang noted that discussing who will remain at the embodied intelligence table today is like predicting internet giants in 2000 — the answer isn't unique. LimX Dynamics, founded in January 2022, focuses on full-size humanoid robots, multi-form legged robots, and embodied intelligence R&D, securing $200M Series B funding in January 2026.

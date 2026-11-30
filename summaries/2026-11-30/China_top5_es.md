@@ -16,6 +16,11 @@ Source/Fuente: RSS + Web extraction
 Nio ha completado su infraestructura de carga a lo largo de la antigua ruta del té y los caballos en Yunnan, marcando un hito significativo. La empresa, fabricante de vehículos eléctricos, planea instalar 100 estaciones de carga en rutas turísticas para finales de este año, mejorando así la accesibilidad para los conductores de autos eléctricos.
 
 4. **Aparece la computadora de escritorio para juegos Lenovo Legion, equipada con placa madre Z990 "Nova Lake"**
-Source/Fuente: RSS + Web extraction
+Source/Fuente: https://www.ithome.com/1/034/731.htm
 
 Recientemente, Lenovo presentó su nueva computadora de escritorio para juegos en un evento de lanzamiento. Entre sus características destacadas se encuentra la placa madre Z990 Nova Lake.
+
+5. **La IA encarnada se parece a la era de portales de internet del 2000, dice el fundador de LimX Dynamics**
+Source/Fuente: https://www.ithome.com/1/034/730.htm
+
+El fundador de LimX Dynamics, Zhang Wei, declaró en LIMX DAY 2026 que la inteligencia encarnada actual se asemeja a la industria de internet durante la era de portales del 2000. Sostiene que los robots no pueden compararse simplemente con autos inteligentes, ya que enfrentan un mundo físico más complejo y deben servir a diversas industrias en escenarios variados. El sector presenta burbujas y sobrecalentamiento similares al internet temprano, pero madurará a medida que la tecnología resuelva los desafíos de generalización operativa. Cuando los robots puedan completar tareas de forma estable en diferentes escenarios, la industria entrará en una nueva fase de desarrollo. Zhang señaló que discutir quién permanecerá en la mesa de la IA encarnada hoy es como predecir gigantes de internet en el 2000 — la respuesta no es única. LimX Dynamics, fundada en enero de 2022, se enfoca en robots humanoides de tamaño completo, robots con patas multi-forma e I+D en IA encarnada, asegurando 200 millones de dólares en financiación Serie B en enero de 2026.
