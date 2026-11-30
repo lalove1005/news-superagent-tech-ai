@@ -1,6 +1,6 @@
 ## Venezuela Tech & IA Top 5
 
-1. **Cómo es el contrato de Luis Arráez con los Yanquis?**
+1. **¿Cómo es el contrato de Luis Arráez con los Yanquis?**
 Source/Fuente: https://www.elnacional.com/deportes/futbol/baseball/como-es-el-contrato-de-luis-araez-con-los-yanquis/
 
 Luis Arráez, infielder venezolano de 29 años, se encuentra en Nueva York para someterse a exámenes médicos que podrían sellar su contrato multianual con los Yanquis de Nueva York. El acuerdo, que podría extenderse por tres temporadas con un valor total de 45 millones de dólares, está en proceso de finalización antes de que expire la convención colectiva. Conocido por su baja tasa de ponches y habilidad defensiva, Arráez ha vestido cinco uniformes diferentes en sus ocho temporadas en MLB. A pesar de ser subestimado en el mercado, ha demostrado ser un bateador de contacto excepcional, con un promedio vitalicio de .316. El contrato con los Yanquis, aún no oficial, podría cerrar la ventana de agencia libre para Arráez, quien ha sido un objetivo para varios equipos debido a su rendimiento constante.

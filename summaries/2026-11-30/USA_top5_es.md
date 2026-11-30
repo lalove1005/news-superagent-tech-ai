@@ -1,9 +1,9 @@
 ## USA Tech & IA Top 5
 
-1. **Nuvacore, una startup de CPU de próxima generación, alcanza una valoración de 2.2 mil millones de dólares**
+1. **La startup de CPU de próxima generación Nuvacore alcanza valoración de 2,2 mil millones de dólares**
 Source/Fuente: https://www.theverge.com/2026/11/30/nuvacore-cpu-startup-valuation
 
-En apenas ocho meses, la startup Nuvacore ha alcanzado una valoración de más de 2.2 mil millones de dólares tras recaudar más de 200 millones de dólares en una ronda de Serie A liderada por Coatue. Fundada por exingenieros de Apple (Gerard Williams, John Bruno y Ram Srinivasan), Nuvacore continúa el legado de Nuvia, adquirida por Qualcomm por 1.4 mil millones de dólares en 2021. Los fundadores aplicarán su experiencia en diseño de CPUs de alto rendimiento para desarrollar próximas generaciones de procesadores para centros de datos y la industria automotriz. Esta inversión destaca el creciente interés en soluciones de silicio personalizadas y la competencia intensificada en la industria de semiconductores.
+En apenas ocho meses, la startup Nuvacore ha alcanzado una valoración de más de 2,2 mil millones de dólares tras recaudar más de 200 millones de dólares en una ronda de Serie A liderada por Coatue. Fundada por exingenieros de Apple (Gerard Williams, John Bruno y Ram Srinivasan), Nuvacore continúa el legado de Nuvia, adquirida por Qualcomm por 1,4 mil millones de dólares en 2021. Los fundadores aplicarán su experiencia en diseño de CPUs de alto rendimiento para desarrollar próximas generaciones de procesadores para centros de datos y la industria automotriz. Esta inversión destaca el creciente interés en soluciones de silicio personalizadas y la competencia intensificada en la industria de semiconductores.
 
 2. **Google implementa verificación por SMS para resolver bloqueos automáticos de cuentas**
 Source/Fuente: https://www.theverge.com/2026/11/30/google-sms-verification-account-suspensions
