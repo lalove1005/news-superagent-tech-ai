@@ -1,0 +1,26 @@
+## Europe Tech & IA Top 5
+
+1. **Pop!_OS 26.04 está disponible – para nuevas instalalaciones, por ahora**
+Source/Fuente: https://distrowatch.com/news/2026/pop-os-26-04-available.html
+
+System76 ha lanzado Pop!_OS 26.04, una actualización basada en Ubuntu 26.04 Resolute Raccoon. La nueva versión presenta el entorno de escritorio COSMIC 1.11.0, el primero construido sobre Wayland, que muchos usuarios valoran. Las principales mejoras incluyen soporte para temas personalizados, tablets gráficas y actualizaciones automáticas en segundo plano. El entorno COSMIC ahora incluye una aplicación de monitoreo del sistema, un visor de archivos y una tienda actualizada. Ofrece mejor accesibilidad, soporte para escritorios remotos y mejoras en juegos. Sin embargo, Pop!_OS 26.04 está diseñado principalmente para hardware moderno y no es fácil de instalar en sistemas antiguos. La actualización requiere un gran partición de sistema EFI, lo que puede representar un desafío para usuarios con particiones estándar de Windows o Mac. Esta versión refuerza la posición de Pop!_OS como distribución Linux especializada para estaciones de trabajo de alto rendimiento.
+
+2. **El gobierno del Reino Unido otorga 9,5 millones de libras a Fujitsu, afectada por escándalos, para mantener operativo una tecnología policial 'crítica' de 52 años**
+Source/Fuente: https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391
+
+El Departamento de Interior del Reino Unido ha concedido a Fujitsu, una empresa tecnológica involucrada en escándalos, un contrato de 9,5 millones de libras para prolongar el soporte del sistema policial Police National Computer (PNC). Este sistema, que lleva 52 años en funcionamiento, sirve a 45 fuerzas de policía locales y 127 organizaciones adicionales. La Home Office, tras un retraso de siete meses, ha confirmado que esta extensión es crucial para garantizar la continuidad del sistema. A pesar de los planes iniciales para desactivar el PNC en 2026, ahora se espera que opere hasta marzo de 2027 mientras se completa la transición al sistema sucesor, el National Law Enforcement Data Service (NLEDS). Esta decisión ha generado cuestionamientos sobre la conformidad en la contratación y la capacidad técnica para mantener un sistema tan antiguo en funcionamiento.
+
+3. **La regresión de Jensen Huang dejó al descubierto la fragilidad de la industria de la IA**
+Source/Fuente: https://www.theverge.com/2026/11/30/nvidia-ceo-jensen-huang-return-leave-ai-industry
+
+El CEO de Nvidia, Jensen Huang, regresó rápidamente a su puesto 11 días después de estar sujeto a una licencia temporal debido a acusaciones de conducta inapropiada y posibles conexiones con espionaje chino. Su reactivación, influenciada por el ex presidente Donald Trump y funcionarios federales, destaca la fragilidad de la industria de inteligencia artificial y su impacto significativo en la economía estadounidense. El regreso de Huang estabilizó temporalmente el precio de sus acciones, aunque el mercado sigue inseguro sobre las implicaciones a largo plazo. El incidente plantea cuestiones sobre la gobernanza corporativa en empresas tecnológicas y la intersección de la IA con asuntos de seguridad nacional. Los observadores del sector notan que este suceso subraya la vulnerabilidad de los líderes de IA y la influencia política en decisiones corporativas.
+
+4. **Quaise Energy desafía los centros de datos espaciales de Musk con solución geotérmica**
+Source/Fuente: https://www.sifted.eu/article/quaise-geothermal-data-centers
+
+La ambiciosa iniciativa de Elon Musk para establecer centros de datos en el espacio, conocida como Starmine, enfrenta competencia con el enfoque geotérmico de Quaise Energy. Quaise recientemente obtuvo un acuerdo de 50 MW con Google para generar energía geotérmica mediante microondas avanzados que perforan hasta 20 kilómetros de profundidad. Aunque la FCC otorgó a Starmine una aprobación condicional, la solución de Quaise ofrece ventajas ambientales y económicas significativas. A diferencia de los centros de datos espaciales, este enfoque no requiere agua y minimiza el impacto ambiental mientras opera en ubicaciones accesibles. Aunque aún debe demostrar viabilidad comercial a gran escala, la tecnología de Quaise podría ofrecer una alternativa más sostenible para la expansión de centros de datos.
+
+5. **Un técnico nervioso causó el incidente del 'humo mágico' en empresa de electrónica**
+Source/Fuente: https://www.theregister.com/offbeat/2026/11/30/nervous-repair-tech-made-magic-smoke/5313368
+
+Un técnico de soporte en una pequeña empresa de suministros electrónicos causó un incidente crítico cuando un panel de control vintage dañó durante una reparación. Bajo presión, Vince conectó el microprocesador directamente a la fuente de alimentación en lugar del conector de datos, provocando el "humo mágico" característico que indica daño en componentes electrónicos. Aunque solo se dañó un chip de memoria de 256 bytes, resultó obsoleto e irremplazable. Vince logró reparar el panel de control con ayuda de un proveedor especializado, pero identificó que las reparaciones de equipos antiguos resultan más costosas que reemplazarlos. Este incidente subraya la importancia de actualizar sistemas obsoletos para evitar daños y costos innecesarios.

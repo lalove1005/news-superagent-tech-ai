@@ -297,20 +297,29 @@ def generate_summary(region, lang, items):
         if article_text:
             print(f"  Summarizing with LLM...")
             summary = summarize_with_llm(title, article_text, lang)
-            
-            if not summary and lang == 'es' and item.get('description'):
-                # Fallback: translate RSS description
-                summary = translate_text(item['description'][:1000], 'es')
-            elif not summary and item.get('description'):
-                summary = item['description'][:500]
         else:
-            # Fallback to RSS description
-            if lang == 'es' and item.get('description'):
-                summary = translate_text(item['description'][:1000], 'es')
-            elif item.get('description'):
-                summary = item['description'][:500]
+            print(f"  Full article not available, using RSS description as fallback")
+        
+        if not summary and item.get('description'):
+            # Use RSS description as fallback text for summarization
+            desc_text = item['description'][:1000]
+            if lang == 'es':
+                summary = translate_text(desc_text, 'es')
             else:
-                summary = ""
+                # For English, check if description is in Chinese and translate first
+                if any('\u4e00' <= c <= '\u9fff' for c in desc_text):
+                    print(f"  Description in Chinese, translating to English...")
+                    summary = translate_text(desc_text, 'en')
+                else:
+                    # For English, summarize the description directly
+                    summary = summarize_with_llm(title, desc_text, 'en')
+                if not summary:
+                    # If still no summary, check if it's Chinese and translate
+                    chinese_match = re.search(r'([^\u4e00-\u9fff]{1,500})', desc_text)
+                    if chinese_match:
+                        summary = chinese_match.group(1)[:500]
+                    else:
+                        summary = desc_text[:500]
         
         if summary:
             content += f"{summary}\n\n"

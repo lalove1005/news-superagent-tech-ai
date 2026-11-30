@@ -1,0 +1,26 @@
+## Venezuela Tech & AI Top 5
+
+1. **How is Luis Arráez's contract with the Yankees structured?**
+Source/Fuente: https://www.elnacional.com/deportes/futbol/baseball/como-es-el-contrato-de-luis-araez-con-los-yanquis/
+
+Luis Arráez, a 29-year-old Venezuelan infielder, is set to join the New York Yankees after passing his medical exams just hours before the MLB's collective bargaining agreement expired. Over his eight-year career, Arráez has played for five different teams, showcasing his exceptional contact hitting and defensive skills. Despite his impressive low strikeout rate and three batting titles, securing a long-term deal was challenging until now. This year, he signed a one-year contract with the San Francisco Giants for $12 million and was later traded to the Philadelphia Phillies, where he finished second in batting average in the National League. With the Yankees losing Jazz Chisholm Jr., Arráez is expected to take on a significant role. The Yankees are reportedly offering Arráez a three-year contract worth $45 million, slightly below the projected market value of $54 million. This move strengthens the Yankees' lineup and addresses their need for a consistent lead-off hitter.
+
+2. **ID cards, passports, fingerprints at risk: VE Sin Filtro warns of severity of SAIME cyberattack**
+Source/Fuente: https://www.elimpulso.com/noticia/2604704/fiscalia-vs-firotros-y-false-senalamiento
+
+VE Sin Filtro has reported a severe cyberattack on Venezuela's National Civil Registry (SAIME), compromising sensitive data including fingerprints, passports, and migration records for approximately two million people. The hacking group BlackHex Brotherhood is demanding a ransom and threatening to release the data if no response is received within 15 days. This breach could be the most significant in the country's history, potentially enabling identity fraud and impersonation. The attack also affected systems at the Ministry of Science and Technology and other public agencies. BlackHex Brotherhood, known for large-scale attacks in Venezuela, has claimed responsibility for this incident and recent attacks on the country's digital infrastructure. The disclosure of this data poses a severe risk to the privacy and security of Venezuelan citizens.
+
+3. **Kim Jong-un to discuss "common interests" with Chinese president**
+Source/Fuente: https://www.elimpulso.com/noticia/2604720/visitas-internacionales
+
+Chinese President Xi Jinping will receive North Korean leader Kim Jong Un in a formal ceremony marking the start of high-level discussions. According to China's Ministry of Foreign Affairs, the visit will include talks and a state dinner. Kim is expected to travel to China by train on Tuesday, passing through the border city of Dandong before returning to North Korea on December 3. This meeting underscores the strong economic and diplomatic ties between China and North Korea, with Beijing as the primary economic partner and source of support for Pyongyang. In October, Kim's brief visit to Dandong highlighted the strengthening of economic relations between the two countries. The discussions will likely cover trade, security, and regional stability issues.
+
+4. **Beijing and Pyongyang confirm Kim Jong-un's upcoming visit to China amid improved relations**
+Source/Fuente: https://www.elnacional.com/deportes/futbol/futbol-hkbk/kim-jong-un-visita-china
+
+Kim Jong-un, the leader of North Korea, is set to visit China at the invitation of Chinese President Xi Jinping. While the exact dates and agenda remain undisclosed, the Chinese Ministry of Foreign Affairs confirmed that Xi will host a welcoming banquet and engage in talks covering bilateral and mutual interests. According to South Korea's National Intelligence Service, Kim is expected to travel on Monday and return on Thursday. The visit aims to boost economic cooperation and coordinate messages ahead of the G20 summit. This trip follows Kim's October visit to Dandong and Xi's June trip to North Korea, where they agreed to open a new chapter in their relations. China, North Korea's primary political and economic ally, is reinforcing its ties amid growing relations between Pyongyang and Moscow.
+
+5. **Antetokounmpo and Wembanyama shone in NBA action**
+Source/Fuente: https://www.elsiglodigital.com/noticias/basket/2604745/antetokounmpo-y-wembayama-brillaron-en-la-jornada-nba
+
+In today's NBA action, Giannis Antetokounmpo led the Miami Heat to a 124-119 victory over the Cleveland Cavaliers, securing Miami's 11th win in November. Starting from the bench due to an Achilles injury, Antetokounmpo scored 36 points, nine rebounds, and four assists, setting a Heat record for most points off the bench. Meanwhile, Victor Wembanyama continued his stellar rookie season, scoring 40 points, grabbing 10 rebounds, and blocking seven shots in a 126-105 win over the Boston Celtics. This marks Wembanyama's sixth game this season with at least 40 points, a feat unmatched since blocks were officially recorded in 1973. The Atlanta Hawks also extended their winning streak to six games, defeat defending champion New York Knicks 132-108, positioning themselves as strong contenders in the Eastern Conference.

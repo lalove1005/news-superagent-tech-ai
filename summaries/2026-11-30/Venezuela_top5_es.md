@@ -1,0 +1,26 @@
+## Venezuela Tech & IA Top 5
+
+1. **Cómo es el contrato de Luis Arráez con los Yanquis?**
+Source/Fuente: https://www.elnacional.com/deportes/futbol/baseball/como-es-el-contrato-de-luis-araez-con-los-yanquis/
+
+Luis Arráez, infielder venezolano de 29 años, se encuentra en Nueva York para someterse a exámenes médicos que podrían sellar su contrato multianual con los Yanquis de Nueva York. El acuerdo, que podría extenderse por tres temporadas con un valor total de 45 millones de dólares, está en proceso de finalización antes de que expire la convención colectiva. Conocido por su baja tasa de ponches y habilidad defensiva, Arráez ha vestido cinco uniformes diferentes en sus ocho temporadas en MLB. A pesar de ser subestimado en el mercado, ha demostrado ser un bateador de contacto excepcional, con un promedio vitalicio de .316. El contrato con los Yanquis, aún no oficial, podría cerrar la ventana de agencia libre para Arráez, quien ha sido un objetivo para varios equipos debido a su rendimiento constante.
+
+2. **Títulos, pasaportes y huellas dactilares en riesgo: VE sin Filtro alerta sobre gravedad del ciberataque al Saime**
+Source/Fuente: https://www.elimpulso.com/noticia/2604704/fiscalia-vs-firotros-y-false-senalamiento
+
+VE sin Filtro ha dado a conocer un ciberataque del grupo BlackHex Brotherhood que afectó al Servicio Administrativo de Identificación, Migración y Extranjería (Saime) de Venezuela, comprometiendo datos sensibles de cerca de dos millones de personas, incluyendo huellas dactilares, pasaportes y registros migratorios. El ataque también impactó al Ministerio de Ciencia y Tecnología y otros tres organismos públicos. BlackHex ha exigido un rescate y amenaza con publicar los datos si no reciben una respuesta en 15 días. La ONG destaca que esta exposición de datos es una de las más graves en la historia del país, poniendo en riesgo la identidad y seguridad de los ciudadanos. Los datos comprometidos incluyen juegos completos de huellas dactilares, fotos y registros migratorios detallados, lo que facilita el fraude y la suplantación de identidad. Además, el acceso a estos registros puede poner en peligro a personas vulnerables.
+
+3. **Kim Jong-un abordará temas de "interés común" con el presidente chino**
+Source/Fuente: https://www.elimpulso.com/noticia/2604720/visitas-internacionales
+
+El presidente chino, Xi Jinping, recibirá al líder de Corea del Norte, Kim Jong Un, con una ceremonia de bienvenida, conversaciones y un banquete. Según el Ministerio de Relaciones Exteriores chino, ambos líderes discutirán temas de interés mutuo. Kim viajará a China el lunes en tren, según informes del Servicio Nacional de Inteligencia de Corea del Sur. Se espera que pase por Dandong el martes, asista a encuentros diplomáticos y regrese a Corea del Norte el 3 de diciembre. China es el principal socio comercial y fuente de apoyo para Corea del Norte. Esta visita sigue a una breve parada de Kim en Dandong en octubre, cuando cruzó simbólicamente un puente que une a ambos países, reflejando la creciente cercanía de sus relaciones económicas.
+
+4. **Pekín y Pionyang confirman la próxima visita de Kim Jong-un a China en pleno acercamiento**
+Source/Fuente: https://www.elnacional.com/deportes/futbol/futbol-hkbk/kim-jong-un-visita-china
+
+El líder norcoreano, Kim Jong-un, visitará China a invitación del presidente Xi Jinping, según han anunciado fuentes oficiales de ambos países. Se espera que Kim inicie su viaje este lunes y regrese el jueves. El NIS surcoreano sugiere que el objetivo es revitalizar la cooperación económica, compartir los resultados de la reciente cumbre APEC y coordinar estrategias hacia Estados Unidos antes del G20. Esta visita sigue a un encuentro en octubre entre Kim y Wang Huning, quien propuso aprovechar el nuevo puente sobre el río Yalu para impulsar el comercio y los intercambios. La relación entre China y Corea del Norte, que comparte una frontera de 1.400 kilómetros, se fortalece en medio de un acercamiento diplomático que incluye una visita de Xi a Corea del Norte en junio.
+
+5. **Antetokounmpo y Wembanyama brillaron en la jornada de NBA**
+Source/Fuente: https://www.elsiglodigital.com/noticias/basket/2604745/antetokounmpo-y-wembayama-brillaron-en-la-jornada-nba
+
+Giannis Antetokounmpo guió al Miami Heat a una victoria crucial sobre los Cleveland Cavaliers, anotando 36 puntos, capturando nueve rebotes y dando cuatro asistencias, estableciendo un récord en la historia del equipo para un jugador que entra desde la banca. Bam Adebayo contribuyó con 19 puntos y nueve rebotes, pero Donovan Mitchell y Jarrett Allen no pudieron evitar la derrota de los Cavaliers. En otro encuentro destacado, Victor Wembanyama lideró a los San Antonio Spurs a una victoria sobre los Boston Celtics con 40 puntos, 10 rebotes y siete bloqueos, extendiendo su racha a seis juegos consecutivos con al menos 40 puntos. La versatilidad y el dominio defensivo del joven talento francés ayudaron a los Spurs, líderes de la Conferencia Oeste, a mantener su posición. Finalmente, los Atlanta Hawks extendieron su racha de victorias a seis al derrotar a los campeones defensores, los New York Knicks, gracias al liderazgo de Jalen Johnson y Nickeil Alexander-Walker.
