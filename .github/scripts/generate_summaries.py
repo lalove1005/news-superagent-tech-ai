@@ -147,14 +147,20 @@ def fetch_full_article(url):
         
         content = response.text
         
+        # Detect WAF/challenge pages
+        if 'waf_verification' in content or '安全检测' in content or 'security check' in content.lower():
+            print(f"  WARNING: {url} returned a WAF/challenge page, skipping", file=sys.stderr)
+            return ""
+        
         # Try multiple content selectors for different sites
         patterns = [
             r'<article[^>]*>(.*?)</article>',
             r'<div[^>]*class="[^"]*article-body[^"]*"[^>]*>(.*?)</div>',
             r'<div[^>]*class="[^"]*post-content[^"]*"[^>]*>(.*?)</div>',
-            r'<div[^>]*class="[^"]*entry-content[^"]*"[^>]*>(.*?)</div>',
             r'<div[^>]*class="[^"]*content[^"]*"[^>]*>(.*?)</div>',
-            r'<main[^>]*>(.*?)</main>',
+            r'<div[^>]*class="article[^"]*"[^>]*>(.*?)</div>',
+            r'<div[^>]*id="article-content"[^>]*>(.*?)</div>',
+            r'<div[^>]*class="[^"]*text[^"]*"[^>]*>(.*?)</div>',
         ]
         
         article_text = ""
@@ -163,6 +169,31 @@ def fetch_full_article(url):
             if matches:
                 article_text = ' '.join(matches)
                 break
+        
+        # Special handling for ithome.com and other Chinese tech sites
+        if not article_text:
+            # Try Chinese tech site patterns
+            th_patterns = [
+                r'<p[^>]*>([\s\S]*?)</p>',
+            ]
+            all_paragraphs = re.findall(r'<p[^>]*>(.*?)</p>', content, re.DOTALL)
+            if all_paragraphs:
+                # Filter out non-content paragraphs (navigation, ads, etc.)
+                filtered = []
+                skip_keywords = ['首页', '评论', '分享', '上一页', '下一页', '导航', '菜单', '懒加载', 'data-']
+                for p in all_paragraphs:
+                    clean_p = re.sub(r'<[^>]+>', ' ', p)
+                    clean_p = ' '.join(clean_p.split()[:100])  # Limit per paragraph
+                    if clean_p and len(clean_p) > 10:
+                        skip = False
+                        for kw in skip_keywords:
+                            if kw in p:
+                                skip = True
+                                break
+                        if not skip and not clean_p.startswith('点击'):
+                            filtered.append(clean_p)
+                if filtered:
+                    article_text = ' '.join(filtered[:20])  # Limit to 20 paragraphs
         
         if not article_text:
             # Fallback: get all paragraph text
@@ -174,6 +205,7 @@ def fetch_full_article(url):
         article_text = re.sub(r'<style[^>]*>.*?</style>', '', article_text, flags=re.DOTALL)
         article_text = re.sub(r'<[^>]+>', ' ', article_text)
         article_text = re.sub(r'&#\d+;', ' ', article_text)
+        article_text = re.sub(r'data-vmark="[^"]*"', '', article_text)
         article_text = re.sub(r'\s+', ' ', article_text).strip()
         
         return article_text[:8000]  # Limit length
