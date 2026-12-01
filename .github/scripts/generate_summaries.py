@@ -325,6 +325,7 @@ def generate_summary(region, lang, items):
         # Fetch full article and summarize
         print(f"  Fetching full article for item {i}...")
         article_text = fetch_full_article(link)
+        summary = ""
         
         if article_text:
             print(f"  Summarizing with LLM...")
