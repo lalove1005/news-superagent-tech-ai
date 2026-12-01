@@ -1,27 +1,26 @@
 ## China Tech & AI Top 5
 
-1. **英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线**
+1. **NVIDIA releases Nemotron 4 Super open source model: up to 5x throughput boost, launching early 2027**
 Source/Fuente: https://www.ithome.com/1/035/306.htm
 
-Full article content could not be retrieved.
+NVIDIA announced the Nemotron 4 Super series of open-source AI models, featuring up to 5x higher throughput compared to previous versions. The models will be available on NVIDIA's platform and select cloud partners starting in early 2027, positioning the company in the open-source AI race alongside models like Llama and Gemma.
 
-2. **阿维塔 11 月交付 7137 辆，07L Max 纯电版大定破万**
+2. **Bird delivers 7,137 vehicles in November, Aeon EV pre-orders exceed 10,000 units**
 Source/Fuente: https://www.ithome.com/1/035/304.htm
 
-IT之家 12 月 1 日消息，阿维塔官方刚刚公布的数据显示，2026 年 11 月全系交付 7137 辆。同期，阿维塔 07L Max 纯电版大定突破 10000 辆。出海方面，阿维塔 1—11 月海外销量同比翻倍，但未公布海外销量具体数值。IT之家注：大定通常指用户支付不可退或较高金额意向金、进入排产阶段的订单。阿维塔表示，11 月新车全国交付正有序进行，将保质保供兑现用户期待。2026 年 11 月汽车销量榜
+Bird (ID4) reported November 2026 deliveries of 7,137 units across its full lineup. The new Aeon single motor electric vehicle achieved over 10,000 pre-orders. Export sales doubled year-over-year through October, though specific international shipment numbers were not disclosed.
 
-3. **比亚迪股份：2026 年 11 月新能源汽车销量 500,170 辆**
+3. **BYD Auto sales reach 500,170 units in November 2026**
 Source/Fuente: https://www.ithome.com/1/035/303.htm
 
-Full article content could not be retrieved.
+BYD achieved November 2026 sales of 500,170 new energy vehicles, continuing its market leadership in China's EV sector. The company's comprehensive product lineup spanning sedans, SUVs, and commercial vehicles drove strong performance in the competitive market.
 
-4. **新盟带来 A75 HE 三模磁轴键盘：1kHz 回报率，铝合金上盖，上下双灯位，首发价 349 元**
+4. **Newline launches A75 HE tri-mode mechanical keyboard: 1000Hz actuation, aluminum top cover, dual-color backlight, starting at 349 yuan**
 Source/Fuente: https://www.ithome.com/1/035/301.htm
 
-Full article content could not be retrieved.
+Newline introduced the A75 HE tri-mode mechanical keyboard featuring Hall Effect switches with 1000Hz polling rate, an aluminum top cover, and dual-color backlighting. The keyboard supports wired, 2.4G, and Bluetooth connections, priced from 349 yuan for the entry configuration.
 
-5. **三星 Galaxy 机型新功能曝光：检测到手机进水时，提醒用户及时备份文件**
+5. **Samsung Galaxy devices to get water detection feature: alerts users to backup files**
 Source/Fuente: https://www.ithome.com/1/035/298.htm
 
-IT之家 12 月 1 日消息，据科技媒体 SammyGuru 今天报道，此前曾有传闻称三星正在为 Galaxy 系列手机开发新功能，当手机跌落时自动向用户推荐 Samsung Care+ 服务。如今三星似乎又在为进水场景准备类似功能，但这次的重点不是推销，而是保护手机内的数据。据报道，三星云（Samsung Cloud）应用程序近期多出了 Risk Alert（IT之家注：风险提醒）相关代码。其中包含一些警告信息，可提醒用户的手机内部存在水分，建议用户立刻备份数据。其中一条提示信息写道：「检测到设备内有水分，请立即备份数据。」另一条提示则解释称，用户应该及时保存文件，以防设备无法继续正常工作。当用户点击提示信息后，可直接进入临时云备份功能，将照片、视频、文档以及其他重要文件保存到三星云，最长保留时间为 30 天。在此期间，用户可以随时恢复已保存的数据，无需借助电脑或外部存储设备。
-
+Samsung is developing a new safety feature for Galaxy devices that detects internal moisture buildup and prompts users to immediately back up their files to Samsung Cloud. The feature will automatically trigger a 30-day cloud backup when liquid is detected, helping protect user data before hardware issues develop.

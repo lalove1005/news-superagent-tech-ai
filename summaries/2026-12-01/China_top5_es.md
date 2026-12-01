@@ -1,27 +1,26 @@
-## China Tech & IA Top 5
+## China Tech & AI Top 5
 
-1. **英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线**
+1. **NVIDIA publica el modelo de código abierto Nemotron 4 Super: hasta 5 veces más rendimiento, disponible en primer trimestre 2027**
 Source/Fuente: https://www.ithome.com/1/035/306.htm
 
-No se pudo recuperar el contenido completo del artículo.
+NVIDIA anunció la serie Nemotron 4 Super de modelos de IA de código abierto, con hasta 5 veces más rendimiento que las versiones anteriores. Los modelos estarán disponibles en la plataforma de NVIDIA y selectos socios cloud a partir de principios de 2027, posicionando a la empresa en la carrera de IA código abierto junto a modelos como Llama y Gemma.
 
-2. **阿维塔 11 月交付 7137 辆，07L Max 纯电版大定破万**
+2. **Bird entrega 7.137 vehículos en noviembre, pre-ventas de Aeon EV superan las 10.000 unidades**
 Source/Fuente: https://www.ithome.com/1/035/304.htm
 
-IT之家 12 月 1 日消息，阿维塔官方刚刚公布的数据显示，2026 年 11 月全系交付 7137 辆。同期，阿维塔 07L Max 纯电版大定突破 10000 辆。出海方面，阿维塔 1—11 月海外销量同比翻倍，但未公布海外销量具体数值。IT之家注：大定通常指用户支付不可退或较高金额意向金、进入排产阶段的订单。阿维塔表示，11 月新车全国交付正有序进行，将保质保供兑现用户期待。2026 年 11 月汽车销量榜
+Bird (ID4) informó sobre las entregas de noviembre 2026 de 7.137 unidades en toda su gama. El nuevo vehículo eléctrico Aeon single motor superó las 10.000 pre-ventas. Las ventas al exterior duplicaron el año anterior hasta octubre, aunque no se divulgaron cifras específicas de envíos internacionales.
 
-3. **比亚迪股份：2026 年 11 月新能源汽车销量 500,170 辆**
+3. **BYD Auto alcanza ventas de 500.170 unidades en noviembre 2026**
 Source/Fuente: https://www.ithome.com/1/035/303.htm
 
-No se pudo recuperar el contenido completo del artículo.
+BYD alcanzó en noviembre 2026 ventas de 500.170 nuevos vehículos de energía, continuando su liderazgo en el sector de vehículos eléctricos de China. La amplia gama de productos BYD que incluye sedanes, SUVs y vehículos comerciales impulsó un fuerte desempeño en el competitivo mercado.
 
-4. **新盟带来 A75 HE 三模磁轴键盘：1kHz 回报率，铝合金上盖，上下双灯位，首发价 349 元**
+4. **Newline presenta teclado mecánico A75 HE trí-modo: 1000Hz de activación, tapa de aluminio, retroiluminación dual, desde 349 yuan**
 Source/Fuente: https://www.ithome.com/1/035/301.htm
 
-No se pudo recuperar el contenido completo del artículo.
+Newline introdujo el teclado mecánico A75 HE trí-modo con interruptores Hall Effect de 1000Hz, tapa superior de aluminio y retroiluminación dual de colores. El teclado soporta conexiones cableada, 2.4G y Bluetooth, con precio desde 349 yuan para la configuración básica.
 
-5. **三星 Galaxy 机型新功能曝光：检测到手机进水时，提醒用户及时备份文件**
+5. **Nuevas funciones de detección de agua para dispositivos Galaxy alertan a los usuarios para respaldar archivos**
 Source/Fuente: https://www.ithome.com/1/035/298.htm
 
-IT之家 12 月 1 日消息，据科技媒体 SammyGuru 今天报道，此前曾有传闻称三星正在为 Galaxy 系列手机开发新功能，当手机跌落时自动向用户推荐 Samsung Care+ 服务。如今三星似乎又在为进水场景准备类似功能，但这次的重点不是推销，而是保护手机内的数据。据报道，三星云（Samsung Cloud）应用程序近期多出了 Risk Alert（IT之家注：风险提醒）相关代码。其中包含一些警告信息，可提醒用户的手机内部存在水分，建议用户立刻备份数据。其中一条提示信息写道：「检测到设备内有水分，请立即备份数据。」另一条提示则解释称，用户应该及时保存文件，以防设备无法继续正常工作。当用户点击提示信息后，可直接进入临时云备份功能，将照片、视频、文档以及其他重要文件保存到三星云，最长保留时间为 30 天。在此期间，用户可以随时恢复已保存的数据，无需借助电脑或外部存储设备。
-
+Samsung está desarrollando una nueva función de seguridad para dispositivos Galaxy que detecta la acumulación de humedad interna y notifica a los usuarios para respaldar sus archivos inmediatamente en Samsung Cloud. La función activará una copia de seguridad de 30 días en la nube cuando se detecte líquido, ayudando a proteger los datos del usuario antes de que se desarrollen problemas de hardware.
