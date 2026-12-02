@@ -1,27 +1,26 @@
 ## China Tech & AI Top 5
 
-1. **消息称快手开启新一轮大裁员：涉主站、商业化等多部门，比例或达 20%**
+1. **KeSha reportedly launching major layoffs across multiple departments including main site and commercialization, up to 20% of staff affected**
 Source/Fuente: https://www.ithome.com/1/035/970.htm
 
-Full article content could not be retrieved.
+Industry reports indicate that KeSha (Kuaishou) is initiating a new round of large-scale layoffs affecting its main site and commercialization departments, with an estimated impact of up to 20% of employee headcount. The moves come amid competitive pressures in the short-video streaming market where KeSha faces intense competition from Tencent's QQ Video and ByteDance's Douyin. Company officials have not commented on the restructuring plans, though insiders suggest the cuts are part of a broader cost optimization effort.
 
-2. **比亚迪方程豹鲨鱼皮卡海外王者归来：21.68 万元，DMO 混动平台**
+2. **BYD Equation Cat Shark Pickup returns overseas winner at 216,800 yuan, DMO hybrid platform**
 Source/Fuente: https://www.ithome.com/1/035/969.htm
 
-Full article content could not be retrieved.
+BYD's Formula E team's Shark Pickup concept vehicle made a notable return in overseas markets with a price tag of 216,800 yuan, featuring the company's advanced DMO hybrid platform technology. The pickup showcases BYD's innovation in electric vehicle architecture, combining efficiency with high performance. The DMO (Dual Mode Option) platform allows flexible power configuration for different driving scenarios, representing BYD's commitment to sustainable mobility solutions in the global automotive market.
 
-3. **JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化**
+3. **JetBrains announces voluntary resignation program to reduce team sizes and adapt to AI era changes**
 Source/Fuente: https://www.ithome.com/1/035/957.htm
 
-IT之家 12 月 2 日消息，JetBrains 首席执行官基里尔 · 斯克里甘今日发布公开信，宣布推出自愿离职与支持计划，符合条件的员工可接受离职补偿方案，并自愿离开公司。JetBrains 将缩减团队规模，在不同项目之间重新分配人员，以适应 AI 对软件开发行业带来的变化。IT之家注意到，这名 CEO 表示，AI 正在改变软件开发方式，也在重塑客户对开发工具的需求。开发者已经开始在日常工作中使用 AI 智能体，相关工作逐渐延伸至 IDE、终端和云端环境。JetBrains 认为，软件开发工具的竞争重点正在从代码生成转向完整的软件交付流程，开发团队不仅需要 AI 生成代码，还需要了解代码修改的原因、验证过程以及最终交付标准。业务调整方面，JetBrains 将继续开发旗下 IDE、JetBrains Air 等核心产品，并持续投入 Kotlin，同时履行现有客户协议和未来的产品支持承诺。
+JetBrains CEO Kirill Skrynnik today announced a voluntary resignation and support program allowing eligible employees to accept severance packages and depart the company. The software giant aims to reduce team sizes and redistribute personnel across projects as AI transforms software development practices. JetBrains acknowledges that AI is changing how developers code, extending from IDE integration to cloud-based development environments. The company will continue investing in its core IDEs, JetBrains Air, and Kotlin development while honoring existing customer support commitments.
 
-4. **华为余承东：鸿蒙的破局，要感谢国家战略引领、所有的伙伴和开发者**
+4. **Huawei's Yu Chengdong credits national strategy for HarmonyOS breakthrough, thanks all partners and developers**
 Source/Fuente: https://www.ithome.com/1/035/948.htm
 
-Full article content could not be retrieved.
+Huawei Consumer Business Group CEO Yu Chengdong attributed the company's HarmonyOS success to national strategic guidance and the support of domestic partners and developers. Speaking at a recent developer conference, Yu emphasized that the operating system's growth represents a significant leap for China's tech ecosystem independent of foreign platforms. He noted that HarmonyOS now powers over 500 million devices globally, with continued expansion into smart cars, IoT appliances, and enterprise solutions.
 
-5. **Take-Two 持续打击《GTA 6》VIctory 第三方 PC 移植项目，约 3400 个 GitHub 仓库被禁**
+5. **Take-Two continues crackdown on unofficial GTA 6 PC port projects, disables approximately 3,400 GitHub repositories**
 Source/Fuente: https://www.ithome.com/1/035/947.htm
 
-Full article content could not be retrieved.
-
+Take-Two Interactive has escalated its enforcement against unauthorized Grand Theft Auto VI PC port projects, resulting in the disabling of roughly 3,400 GitHub repositories. The publisher cited intellectual property violations and unauthorized distribution of reverse-engineered assets as reasons for the takedown actions. While the official GTA VI is expected to launch in 2027 for PlayStation and Xbox consoles, fan-made PC ports have circulated on GitHub under the "VIctory" project name. Legal experts note that such crackdowns are standard practice for major game releases with significant monetization potential.

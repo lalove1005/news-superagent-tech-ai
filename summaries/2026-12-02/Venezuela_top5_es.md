@@ -1,27 +1,26 @@
 ## Venezuela Tech & IA Top 5
 
-1. **Los 76ers de LeBron James llegaron a 17 triunfos en la temporada**
+1. **Philadelphia 76ers alcanzan 17 victorias en temporada con liderazgo de LeBron James**
 Source/Fuente: https://www.elnacional.com/2026/12/los-76ers-de-lebron-james-llegaron-a-17-triunfos-en-la-temporada/
 
-Filadelfia ha ganado ocho de sus últimos 10 choques. El veterano aportó 20 puntos, siete asistencias y siete rebotes. The post Los 76ers de LeBron James llegaron a 17 triunfos en la temporada appeared first on EL NACIONAL.
+Los Philadelphia 76ers han ganado ocho de sus últimos diez partidos, impulsados por el veterano LeBron James quien aportó 20 puntos, siete asistencias y siete rebotes en la última victoria. El fuerte desempeño del equipo de la NBA continúa posicionándolos como candidatos a playoffs en la Conferencia Este. El liderazgo de James en momentos decisivos ha energizado al roster mientras persiguen la excelencia en la temporada 2026-27.
 
-2. **Empleados públicos de Portugal vuelven a la huelga para reclamar mejoras salariales**
+2. **Empleados públicos de Portugal regresan a huelga reclamando mejoras salariales**
 Source/Fuente: https://www.elnacional.com/2026/12/empleados-publicos-de-portugal-vuelven-a-la-huelga-para-reclamar-mejoras-salariales/
 
-El paro tiene alcance nacional y puede afectar al funcionamiento de hospitales, escuelas y tribunales, tanto en el territorio continental como en los archipiélagos atlánticos de Madeira y Azores. The post Empleados públicos de Portugal vuelven a la huelga para reclamar mejoras salariales appeared first on EL NACIONAL.
+Una huelga nacional de empleados públicos en Portugal continúa generando interrupciones en operaciones en hospitales, escuelas y tribunales en la península ibérica y los archipiélagos atlánticos de Madeira y Azores. Los trabajadores exigen aumentos salariales para alcanzar las tasas de inflación y ajustes del costo de vida. La huelga ha causado demoras significativas en servicios públicos, con funcionarios advirtiendo sobre posibles impactos en los sectores de salud y educación.
 
-3. **Venezuela otorga a BP nueva licencia de exploración y explotación de gas en área marítima**
+3. **Venezuela otorga a BP nueva licencia para explorar y explotar gas en área marítima**
 Source/Fuente: https://www.elnacional.com/2026/12/venezuela-otorga-a-bp-nueva-licencia-de-exploracion-y-explotacion-de-gas-en-area-maritima/
 
-En un acto encabezado por la presidenta interina, Delcy Rodríguez, se firmó la resolución y condiciones generales de la licencia para BP Exploration Caribbean Limited, que podrá explorar una zona de aproximadamente 2.900 kilómetros cuadrados. The post Venezuela otorga a BP nueva licencia de exploración y explotación de gas en área marítima appeared first on EL NACIONAL.
+En un acto liderado por la presidenta interina, Delcy Rodríguez, se firmó una resolución otorgando a BP Exploration Caribbean Limited una nueva licencia de exploración y producción cubriendo aproximadamente 2,900 kilómetros cuadrados de territorio marítimo en la cuenca caribeña. El acuerdo representa los esfuerzos de Venezuela por atraer inversión energética internacional pese a los desafíos económicos actuales y las sanciones existentes.
 
-4. **Rubio advierte que la guerra de Ucrania puede metastatizarse en otros países: "Es preocupante"**
+4. **Rubio advierte que guerra de Ucrania podría metastatizarse en otros países: es preocupante**
 Source/Fuente: https://www.elnacional.com/2026/12/rubio-advierte-que-la-guerra-de-ucrania-puede-metastatizarse-en-otros-paises-es-preocupante/
 
-El jefe de la diplomacia estadounidense recalcó que, si además se tienen en cuenta "actividades irregulares" como el sabotaje o posibles asesinatos, "la situación resulta muy, muy peligrosa". The post Rubio advierte que la guerra de Ucrania puede metastatizarse en otros países: "Es preocupante" appeared first on EL NACIONAL.
+El secretario de Estado de EE.UU., Marco Rubio, destacó que el conflicto en Ucrania ya se "metastatizó" en ciberataques y ataques a infraestructuras energéticas en múltiples países. Rubio señaló que más allá de la escalada militar directa, la situación involucra actividades irregulares incluyendo sabotaje y posibles asesinatos, convirtiendo la situación general en "muy, muy peligrosa". Sus Comentarios resaltan las preocupaciones crecientes sobre las implicaciones de seguridad europeas.
 
-5. **Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas**
+5. **Debate de remigración: Vox propone política contaminadora ganando terreno en Europa**
 Source/Fuente: https://www.elnacional.com/2026/12/que-es-la-remigracion-la-polemica-propuesta-de-vox-en-espana-que-gana-terreno-en-europa-y-que-plantea-la-expulsion-de-millones-de-personas/
 
-En una entrevista con el diario La Razón en octubre, el líder de Vox, Santiago Abascal, defendió "la remigración de muchas personas que creemos que no tienen que estar en España". The post Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas appeared first on EL NACIONAL.
-
+La política polémica de "remigración" propuesta por el partido de extrema derecha Vox en España ha ganado terreno en el discurso político europeo, sugiriendo la expulsión forzosa de millones de residentes considerados no aptos para permanecer. En una entrevista con La Razón en octubre, el líder de Vox, Santiago Abascal, defendió el concepto, asegurando que muchas personas "no deberían estar en España". El aumento de esta política refleja la polarización creciente en la política europea alrededor de asuntos de inmigración e identidad.

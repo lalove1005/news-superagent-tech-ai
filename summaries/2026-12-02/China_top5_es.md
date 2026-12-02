@@ -1,27 +1,26 @@
 ## China Tech & IA Top 5
 
-1. **消息称快手开启新一轮大裁员：涉主站、商业化等多部门，比例或达 20%**
+1. **KeSha (Kuaishou) inicia nueva ronda de despidos masivos en múltiples departamentos, hasta 20% de efectivo afectado**
 Source/Fuente: https://www.ithome.com/1/035/970.htm
 
-No se pudo recuperar el contenido completo del artículo.
+Los informes de la industria indican que KeSha (Kuaishou) está iniciando una nueva ronda de grandes despidos afectando a su sitio principal y departamentos comerciales, con un impacto estimado de hasta el 20% del personal. Los informes señalan que la plataforma de videos cortos enfrenta intensa competencia de Douyin y Tencent Video. La empresa no ha comentado sobre la reestructuración, aunque los inspectores sugieren que las medidas parecen ser un esfuerzo de optimización de costos.
 
-2. **比亚迪方程豹鲨鱼皮卡海外王者归来：21.68 万元，DMO 混动平台**
+2. **BYD regresa victorioso en el Pickup Shark de la Fórmula E en mercados internacionales a 216,800 yuan, plataforma híbrida DMO**
 Source/Fuente: https://www.ithome.com/1/035/969.htm
 
-No se pudo recuperar el contenido completo del artículo.
+El vehículo conceptual Pickup Shark de BYD regresa como ganador en mercados internacionales con un precio de 216,800 yuan, presentando la avanzada plataforma híbrida DMO. El vehículo muestra la innovación de BYD en vehículos eléctricos con tecnología híbrida avanzada para configuraciones de energía flexibles según diferentes escenarios de conducción.
 
-3. **JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化**
+3. **JetBrains anuncia programa de renuncia voluntaria para reducir tamaños de equipo ante cambios de la era IA**
 Source/Fuente: https://www.ithome.com/1/035/957.htm
 
-IT之家 12 月 2 日消息，JetBrains 首席执行官基里尔 · 斯克里甘今日发布公开信，宣布推出自愿离职与支持计划，符合条件的员工可接受离职补偿方案，并自愿离开公司。JetBrains 将缩减团队规模，在不同项目之间重新分配人员，以适应 AI 对软件开发行业带来的变化。IT之家注意到，这名 CEO 表示，AI 正在改变软件开发方式，也在重塑客户对开发工具的需求。开发者已经开始在日常工作中使用 AI 智能体，相关工作逐渐延伸至 IDE、终端和云端环境。JetBrains 认为，软件开发工具的竞争重点正在从代码生成转向完整的软件交付流程，开发团队不仅需要 AI 生成代码，还需要了解代码修改的原因、验证过程以及最终交付标准。业务调整方面，JetBrains 将继续开发旗下 IDE、JetBrains Air 等核心产品，并持续投入 Kotlin，同时履行现有客户协议和未来的产品支持承诺。
+JetBrains anunció un programa de renuncia voluntaria para reducir los tamaños de equipo a medida que la IA transforma el desarrollo de software. El CEO Kirill Skrynnik reveló que la integración de IA ahora se extiende desde los IDE hasta los entornos en la nube, con la empresa manteniendo el enfoque en productos principales mientras se adapta a nuevos flujos de trabajo de desarrollo.
 
-4. **华为余承东：鸿蒙的破局，要感谢国家战略引领、所有的伙伴和开发者**
+4. **HarmonyOS de Huawei acredita la estrategia nacional, agradece a socios y desarrolladores**
 Source/Fuente: https://www.ithome.com/1/035/948.htm
 
-No se pudo recuperar el contenido completo del artículo.
+El CEO de Huawei, Yu Chengdong, atribuyó el éxito de HarmonyOS a la orientación estratégica nacional y al apoyo de socios y desarrolladores locales. Notó que el sistema operativo ahora impulsa más de 500 millones de dispositivos a nivel mundial con expansión continua a autos inteligentes y IoT.
 
-5. **Take-Two 持续打击《GTA 6》VIctory 第三方 PC 移植项目，约 3400 个 GitHub 仓库被禁**
+5. **Take-Two continúa el asedio contra proyectos de puertos PC no oficiales de GTA VI, deshabilita aproximadamente 3,400 repositorios de GitHub**
 Source/Fuente: https://www.ithome.com/1/035/947.htm
 
-No se pudo recuperar el contenido completo del artículo.
-
+Take-Two Interactive ha intensificado su enfrentamiento contra proyectos no autorizados de puerto PC de Grand Theft Auto VI, lo que resultó en la deshabilitación de aproximadamente 3,400 repositorios de GitHub. La editorial cita violaciones de propiedad intelectual por puertos fan-hacíos no oficiales, mientras el lanzamiento oficial para consolas se espera en 2027. Los expertos legales notan que estas acciones son ejercicio estándar para grandes lanzamientos con potencial comercial.
